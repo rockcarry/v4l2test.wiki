@@ -72,7 +72,7 @@ I have the android source of AllWinner A33, so I did not test how to build v4l2t
 
 if someone find the way and build successfuly using NDK, please tell me, appreciate for sharing experience with me.
 
-
+some SoC platform dose not implements the standard linux v4l2 video device, such as qcom. so if want to use this project on it, we need change the source code.
 
 
 
